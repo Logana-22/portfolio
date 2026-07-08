@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certificates | Logana Latchmi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">LOGANA</div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+    </nav>
+
+</header>
+
+
+<section class="certificate-page">
+
+    <div class="section-title">
+
+        <h4>MY CERTIFICATIONS</h4>
+
+        <h2>Professional Certifications</h2>
+
+        <p>
+            Click any certificate to view it in full size.
+        </p>
+
+    </div>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-box">
+
+            <img src="images/certificates/databrick2.jpg"
+                 onclick="openCertificate(this.src)">
+
+            <h3>Databricks</h3>
+
+            <p>SQL</p>
+
+        </div>
+
+
+        <div class="certificate-box">
+
+            <img src="images/certificates/databrick.jpg"
+                 onclick="openCertificate(this.src)">
+
+            <h3>Databricks</h3>
+
+            <p>AI / BI Fundamentals</p>
+
+        </div>
+
+
+        <div class="certificate-box">
+
+            <img src="images/certificates/ibm.jpg"
+                 onclick="openCertificate(this.src)">
+
+            <h3>IBM SkillsBuild</h3>
+
+            <p>Web Development</p>
+
+        </div>
+
+
+        <div class="certificate-box">
+
+            <img src="images/certificates/bytexl.jpg"
+                 onclick="openCertificate(this.src)">
+
+            <h3>ByteXL</h3>
+
+            <p>Digital Marketing</p>
+
+        </div>
+
+
+        <div class="certificate-box">
+
+            <img src="images/certificates/python bytexl.jpg"
+                 onclick="openCertificate(this.src)">
+
+            <h3>ByteXL</h3>
+
+            <p>Python for Placement Training</p>
+
+        </div>
+
+
+        <div class="certificate-box">
+
+            <img src="images/certificates/pinnacleplus.jpg"
+                 onclick="openCertificate(this.src)">
+
+            <h3>Analytics Vidhya</h3>
+
+            <p>Pinnacle Plus</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Popup -->
+
+<div id="certificateModal" class="certificate-modal">
+
+    <span class="close-btn" onclick="closeCertificate()">&times;</span>
+
+    <img id="popupImage">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
