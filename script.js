@@ -6,21 +6,23 @@
 
 const header = document.querySelector("header");
 
-window.addEventListener("scroll", () => {
+if(header){
 
-    if (window.scrollY > 50) {
+window.addEventListener("scroll",()=>{
 
-        header.style.background = "rgba(8,17,31,0.98)";
-        header.style.boxShadow = "0 5px 20px rgba(0,0,0,0.4)";
+    if(window.scrollY>50){
 
-    } else {
+        header.style.background="rgba(20,26,38,.95)";
 
-        header.style.background = "rgba(8,17,31,0.9)";
-        header.style.boxShadow = "none";
+    }else{
+
+        header.style.background="transparent";
 
     }
 
 });
+
+}
 
 // Smooth Button Animation
 
