@@ -295,10 +295,13 @@ nav a:hover{
 }
 
 .skills-container{
+
     display:grid;
+
     grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-    gap:25px;
-    margin-top:50px;
+
+    gap:20px;
+
 }
 
 .skill-card{
@@ -912,5 +915,154 @@ footer p{
     margin:0 auto;
 
     line-height:1.8;
+
+}
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+header{
+
+    padding:15px 6%;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+nav{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+}
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding:100px 6% 60px;
+
+    gap:40px;
+
+}
+
+.hero-text{
+
+    width:100%;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+.hero h2{
+
+    font-size:24px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+    line-height:28px;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.social-links{
+
+    justify-content:center;
+
+}
+
+.image-circle{
+
+    width:280px;
+
+    height:280px;
+
+}
+
+.about-content{
+
+    text-align:center;
+
+}
+
+.skills-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.projects-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+   
+    gap:30px;
+
+}
+
+.achievement-preview{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.experience-card{
+
+    width:100%;
+
+}
+
+.certificate-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+footer{
+
+    text-align:center;
+
+}
+
+.footer-links{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
 
 }
