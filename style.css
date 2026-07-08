@@ -1066,3 +1066,74 @@ footer{
 }
 
 }
+/*================ MOBILE MENU =================*/
+
+.menu-toggle{
+
+    display:none;
+
+    font-size:30px;
+
+    color:#22D3EE;
+
+    cursor:pointer;
+
+}
+
+@media(max-width:768px){
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 25px;
+
+}
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+nav{
+
+    display:none;
+
+    position:absolute;
+
+    top:80px;
+
+    left:0;
+
+    width:100%;
+
+    background:#141A26;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:20px 0;
+
+    gap:20px;
+
+}
+
+nav.active{
+
+    display:flex;
+
+}
+
+nav a{
+
+    font-size:18px;
+
+}
+
+}
